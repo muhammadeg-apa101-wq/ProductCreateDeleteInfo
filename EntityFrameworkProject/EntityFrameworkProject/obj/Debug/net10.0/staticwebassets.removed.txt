@@ -1,0 +1,4 @@
+C:\Users\baloglan\Desktop\EntityFrameworkProject\EntityFrameworkProject\wwwroot\img\shop-14-img.jpg
+C:\Users\baloglan\Desktop\EntityFrameworkProject\EntityFrameworkProject\wwwroot\img\5c0325a5-53e4-4f19-b201-2e0e3b503845_Без названия.jpg
+C:\Users\baloglan\Desktop\EntityFrameworkProject\EntityFrameworkProject\wwwroot\img\6ada0779-9f2c-49e2-a544-58b52ad4ff91_images.jpg
+C:\Users\baloglan\Desktop\EntityFrameworkProject\EntityFrameworkProject\wwwroot\img\9043e102-8e81-41d4-87f9-1abd86e7e8f2_Без названия (1).jpg
